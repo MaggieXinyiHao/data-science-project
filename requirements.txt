@@ -1,0 +1,18 @@
+# Environment for Team05_Executed_Analysis.ipynb (Python 3.12)
+#
+# Core scientific stack. Versions for numpy, pandas and scikit-learn are
+# taken from the executed notebook's recorded run_summary.json.
+numpy==2.5.4
+pandas==2.2.3
+scikit-learn==1.9.1
+
+# Plotting. layout='constrained' and boxplot(tick_labels=...) require >=3.9.
+matplotlib>=3.9
+
+# Required by pandas.read_excel to open the .xlsx UCI workbook.
+openpyxl>=3.1
+
+# Required to open and run the .ipynb notebook.
+ipython>=8.24
+ipykernel>=6.29
+jupyter>=1.0
