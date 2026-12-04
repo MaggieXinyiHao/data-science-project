@@ -1,0 +1,6 @@
+step,remaining
+Workbook lines,1067371
+Remove exact duplicates,1033036
+Require customer ID,797885
+Exclude cancellation invoice codes,779495
+Require positive quantity and unit price,779425

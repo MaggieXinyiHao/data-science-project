@@ -1,0 +1,5 @@
+segment,customers,median_frequency,median_recency,median_spend_gbp
+Inactive over 180 days,2401,2.0,407.62152777777777,407.94
+Other observed buyers,953,2.0,105.46944444444445,529.73
+Recent frequent buyers,1623,10.0,19.468055555555555,3435.86
+Recent repeat buyers,901,3.0,30.363194444444446,774.5200000000001
